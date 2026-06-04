@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    position: relative;
+    box-sizing: border-box;
+}
+
+body {
+    background: white;
+    padding: 0.5rem 2rem 2rem;
+    font-family: Arial, sans-serif;
+}
+
+p {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 80 0 20px;
+}
+h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: 2rem;
+    color: yellow;
+    margin: 134px 0;
+}
+
+h1, h2, p {
+    text-align: center;
+    font-family: 'Cinzel Decorative', serif;
+    font-style: normal;
+}
+
+.conjunto {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+
+.ficha {
+    width: 232px;
+    height: 600px;
+    margin: 10px;
+    position: relative;
+}
+
+.targeta, .caja {
+    position: absolute;
+    bottom: 0;
+    margin: 0 15px 0 12px;
+}
+
+.targeta {
+    width: 100%;
+    height: 450px;
+    background: white;
+    z-index: 1;
+    box-shadow: 0 0 8px orange;
+}
+
+.targeta:hover {
+    transform: scale(120%);
+}
+
+.caja {
+    height: 350px;
+    width: 100%;
+    z-index: 2;
+    background: orange;
+}
+
+.foto {
+    width: 98px;
+    height: 98px;
+    border-radius: 50%;
+    margin: 0 auto;
+    border: 2px solid orange;
+    overflow: hidden;
+}
+
+.foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 480px) {
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.2rem; margin: 40px 0; }
+    p { font-size: 1rem; }
+    .conjunts { flex-direction: column; gap: 30px; }
+    .ficha { width: 100%; max-width: 250px; height: 450px; margin: 0 auto; }
+    .targeta { width: 90%; height: 350px; margin: 0 auto; left: 0; right: 0; }
+    .caja { width: 100%; margin: 0; }
+    .foto { width: 70px; height: 70px; }
+    .targeta:hover { transform: scale(1.05); }
+}
